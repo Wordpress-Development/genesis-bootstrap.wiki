@@ -22,9 +22,7 @@ There are hundreds of free themes on the internet you can instantly implement in
 ### Cerulean
 `https://maxcdn.bootstrapcdn.com/bootswatch/3.3.5/cerulean/bootstrap.min.css`
 
-<p style="width: 50%">
 ![Cerulean](http://bootswatch.com/cerulean/thumbnail.png)
-</p>
 
 ***
 
