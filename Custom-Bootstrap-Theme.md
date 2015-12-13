@@ -1,4 +1,6 @@
-# To add a custom version of bootstrap simply drop the following function in your functions.php
+# Implementation
+
+**To add a custom version of bootstrap simply drop the following function in your functions.php**
 
 ```php
 function gb3_bootstrap_theme_override( $css_url ) {
@@ -9,10 +11,10 @@ add_filter( 'bsg_css_url', 'gb3_bootstrap_theme_override' );
 
 ***
 
-Do you want to create your own theme? Visit [this link and follow the instructions to create a custom bootstrap theme](http://bootstrap-live-customizer.com/).
+_Do you want to create your own theme? Visit [this link and follow the instructions to create a custom bootstrap theme](http://bootstrap-live-customizer.com/)._
 
 
-## There are hundreds of free themes on the internet you can instantly implement into Bootstrap Genesis. So if you don't feel like you can design your own or would rather include one that's already been made, I've included a few of the most popular free themes below. To use, simply copy the theme url below that you want to use and replace it with the one in the above function.
+There are hundreds of free themes on the internet you can instantly implement into **Bootstrap Genesis**. So if you don't feel like you can design your own or would rather include one that's already been made, I've included a few of the most popular free themes below. To use, simply _copy the theme url below_ that you want to use and _replace it with the one in the above function_.
 
 
 ### Cerulean
