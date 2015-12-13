@@ -1,4 +1,4 @@
-# Implementation
+# Instructions
 
 **To add a custom version of bootstrap simply drop the following function in your functions.php**
 
@@ -10,6 +10,8 @@ add_filter( 'bsg_css_url', 'gb3_bootstrap_theme_override' );
 ```
 
 ***
+
+
 
 _Do you want to create your own theme? Visit [this link and follow the instructions to create a custom bootstrap theme](http://bootstrap-live-customizer.com/)._
 
