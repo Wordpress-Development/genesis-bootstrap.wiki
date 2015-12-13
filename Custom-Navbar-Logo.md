@@ -41,7 +41,7 @@ Simply upload your logo to replace the site title text (see below).
 
 If your logo appears to small or large in the menu simply adjust the top and bottom inline padding styles of `.navbar-brand > img` .
 
-*Example making the image appear larger... Just make the `.navbar-brand` inline padding less.* 
+*Example making the image appear larger... Just make the `.navbar-brand > img` inline padding less.* 
 
     style="padding-top: 2px; padding-bottom: 2px;"
 
