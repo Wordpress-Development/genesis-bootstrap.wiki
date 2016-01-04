@@ -27,7 +27,7 @@ function themeprefix_add_css_attr( $attributes ) {
 ```
 
 
-**Replace a Default Attribute **
+**Replace a Default Attribute**
 ```php
 add_filter( 'genesis_attr_sidebar-primary', 'themeprefix_primary_nav_id' );
 function themeprefix_primary_nav_id( $attributes ) {
