@@ -22,3 +22,7 @@ Below are examples on how to swap `container` wraps for `fluid-container` wraps 
 `site-inner`
 
 `add_filter( 'genesis_structural_wrap-site-inner', 'tbg3_wrap_container_fluid', 99, 2);`
+
+Or remove a wrap completely
+
+`add_filter( 'genesis_structural_wrap-site-inner', '__return_empty_string' );`
