@@ -41,6 +41,19 @@ add_filter( 'genesis_structural_wrap-site-inner', '__return_empty_string' );
 
 
 
+
+__bsg_wrap_all_container_fluid();
+Or use in functions.php :
+function mytheme_return_full_wrap_pages(){
+	if ( is_page('foo') ||  is_page('bar') {
+		__bsg_wrap_all_container_fluid();
+	}
+}
+add_action('genesis_before', 'mytheme_return_full_wrap_pages');
+
+
+
+
 ###Remove a wrap completely and make the layout full width:
 
 ```php
