@@ -37,33 +37,27 @@ add_filter( 'genesis_structural_wrap-site-inner', 'tbg3_wrap_container_fluid', 9
 
 ```php
 add_filter( 'genesis_structural_wrap-site-inner', '__return_empty_string' );
+
 ```
 
 
 
 
-__bsg_wrap_all_container_fluid();
-Or use in functions.php :
-function mytheme_return_full_wrap_pages(){
-	if ( is_page('foo') ||  is_page('bar') {
-		__bsg_wrap_all_container_fluid();
-	}
-}
-add_action('genesis_before', 'mytheme_return_full_wrap_pages');
 
 
 
 
-###Remove a wrap completely and make the layout full width:
+###Replace Container Wrap for all Container Fluid and and make the layout full width on the home page:
 
 ```php
 add_action( 'genesis_meta', 'bw_force_layout' );
 function bw_force_layout() {
     if (is_home() || is_front_page()) {
+      add_action('genesis_before', 'bsg_wrap_all_container_fluid');
       add_filter( 'genesis_pre_get_option_site_layout', '__genesis_return_full_width_content' ,11 );
-      add_filter( 'genesis_structural_wrap-site-inner', '__genesis_return_fluid_container_wrap',99 ,2 );
     }
 }
+
 ```
 
 
