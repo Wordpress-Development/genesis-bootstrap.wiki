@@ -63,6 +63,7 @@ function bw_force_layout() {
 
 ###Remove Wrap all together and make the page full width (good for a custom home page:
 
+```php
 add_action( 'genesis_meta', 'bw_force_layout' );
 function bw_force_layout() {
     if (is_home() || is_front_page()) {
@@ -70,3 +71,4 @@ function bw_force_layout() {
       add_filter( 'genesis_pre_get_option_site_layout', '__genesis_return_full_width_content' ,11 );
     }
 }
+```
