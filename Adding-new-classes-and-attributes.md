@@ -15,6 +15,7 @@ function bsg_list_genesis_attr_filters() {
 		}
 	}
     foreach ( $genesis_attr_filters as $name => $attr_vals ) {
+                   $name = str_replace("genesis_attr_","",$name);
 		$output .= "<li>$name</li>";
 	}
     print "$output</ul>";
